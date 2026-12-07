@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "tenant.status_changed.v1",
+  "type": "object",
+  "required": ["event_id", "event_type", "contract_version", "tenant_id", "occurred_at", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "const": "tenant.status_changed" },
+    "contract_version": { "const": "v1" },
+    "tenant_id": { "type": "string", "format": "uuid" },
+    "occurred_at": { "type": "string", "format": "date-time" },
+    "payload": {
+      "type": "object",
+      "required": ["tenant_id", "previous_status", "new_status"],
+      "properties": {
+        "tenant_id": { "type": "string", "format": "uuid" },
+        "previous_status": { "type": "string" },
+        "new_status": { "type": "string" },
+        "reason": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

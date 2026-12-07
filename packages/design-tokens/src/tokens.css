@@ -1,0 +1,42 @@
+:root {
+  --hms-primary: #2563EB;
+  --hms-primary-hover: #1D4ED8;
+  --hms-primary-light: #EFF6FF;
+  --hms-secondary: #475569;
+  --hms-bg: #F6F8FB;
+  --hms-surface: #FFFFFF;
+  --hms-text-primary: #0F172A;
+  --hms-text-secondary: #64748B;
+  --hms-text-secondary-on-bg: #475569;
+  --hms-border: #E2E8F0;
+  --hms-success: #15803D;
+  --hms-warning: #B45309;
+  --hms-error: #DC2626;
+  --hms-info: #0369A1;
+  --hms-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--hms-font-sans);
+    background-color: var(--hms-bg);
+    color: var(--hms-text-primary);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--hms-primary);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

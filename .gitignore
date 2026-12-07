@@ -1,0 +1,48 @@
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!.env.testing.example
+*.pem
+*.key
+secrets/
+
+# Node & Frontend
+node_modules/
+dist/
+build/
+.turbo/
+.vite/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+tests/e2e/screenshots/*.png
+
+# PHP & Laravel
+apps/backend/vendor/
+apps/backend/storage/logs/*.log
+apps/backend/storage/framework/cache/*
+apps/backend/storage/framework/sessions/*
+apps/backend/storage/framework/views/*
+apps/backend/bootstrap/cache/*.php
+!apps/backend/bootstrap/cache/.gitignore
+apps/backend/.phpunit.result.cache
+
+# Rust
+target/
+services/*/target/
+
+# Backups & Temp
+backups/*.sql
+backups/*.dump
+backups/*.gpg
+tmp/

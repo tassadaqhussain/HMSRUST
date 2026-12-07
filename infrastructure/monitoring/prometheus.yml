@@ -1,0 +1,12 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'hms-rust-services'
+    static_configs:
+      - targets:
+          - 'rust-device-gateway:9101'
+          - 'rust-fhir-engine:9102'
+          - 'rust-scheduler:9103'
+          - 'rust-analytics:9104'
+          - 'rust-data-processor:9105'

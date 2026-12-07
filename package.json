@@ -1,0 +1,23 @@
+{
+  "name": "hms-monorepo",
+  "private": true,
+  "packageManager": "pnpm@11.16.0",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev:hospital": "pnpm --filter @hms/hospital-web dev",
+    "dev:super-admin": "pnpm --filter @hms/super-admin dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "test:e2e": "playwright test",
+    "backend:test": "cd apps/backend && php artisan test",
+    "backend:serve": "cd apps/backend && php artisan serve --port=8000"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "typescript": "^5.8.3"
+  }
+}

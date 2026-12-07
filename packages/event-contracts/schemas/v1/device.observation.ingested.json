@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "device.observation.ingested.v1",
+  "type": "object",
+  "required": ["event_id", "event_type", "contract_version", "tenant_id", "occurred_at", "payload"],
+  "properties": {
+    "event_id": { "type": "string", "format": "uuid" },
+    "event_type": { "const": "device.observation.ingested" },
+    "contract_version": { "const": "v1" },
+    "tenant_id": { "type": "string", "format": "uuid" },
+    "occurred_at": { "type": "string", "format": "date-time" },
+    "payload": {
+      "type": "object",
+      "required": ["device_id", "patient_id", "observation_code", "value", "unit", "measured_at"]
+    }
+  }
+}

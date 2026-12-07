@@ -1,0 +1,14 @@
+---
+description: Enterprise HMS architectural, security, clinical safety, and UI standards
+alwaysApply: true
+---
+
+# Enterprise HMS Project Rules
+
+1. Follow `AGENTS.md` and `docs/ARCHITECTURE.md` strictly.
+2. Enforce tenant isolation on every backend query, cache key, job, and API resource; never trust client-supplied `tenant_id`.
+3. Never use floats for monetary values; always use PostgreSQL `NUMERIC` and `bcmath`/string decimals.
+4. Keep `audit_logs`, clinical signed notes, and posted financial entries immutable; use amendments and reversals.
+5. Reuse `@hms/ui`, `@hms/design-tokens`, `@hms/validation`, `@hms/shared-types`, and `@hms/api-client` across frontend apps.
+6. Reject purple/pink AI gradients, glassmorphism, decorative emojis, and color-only status indicators.
+7. Never report unverified tests or mocked integrations as passing; record exact commands and outcomes in `docs/PROGRESS.md`.
